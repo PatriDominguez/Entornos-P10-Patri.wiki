@@ -40,3 +40,5 @@ eza.
 * Eliminar los decimales del número
 * Dados tres coeficientes ejecutar la ecuación de segundo
 grado
+
+En las tareas que teneis asignadas encontrareis más instrucciones sobre como realizar los métodos.
