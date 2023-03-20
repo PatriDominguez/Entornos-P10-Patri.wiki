@@ -45,5 +45,4 @@ grado
 ***
 
 
-- En las tareas que teneis asignadas encontrareis más instrucciones sobre como realizar los métodos.
 - Recordad que cada desarrollo o mejora se debe hacer en una rama diferente a la rama master y la rama dev.
