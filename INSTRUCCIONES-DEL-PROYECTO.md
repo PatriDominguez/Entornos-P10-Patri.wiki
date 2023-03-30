@@ -46,3 +46,4 @@ grado
 
 
 - Recordad que cada desarrollo o mejora se debe hacer en una rama diferente a la rama master y la rama dev.
+- Encontrareis más información sobre las tareas que teneis asignadas en el apartado "issues".
